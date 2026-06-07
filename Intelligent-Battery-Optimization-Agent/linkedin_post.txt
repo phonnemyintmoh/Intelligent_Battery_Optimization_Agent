@@ -1,0 +1,18 @@
+I completed my project: Intelligent Battery Optimization Agent Using Python.
+
+This project solves the real-world problem of laptop battery drain, especially for students and laptop users. The system monitors battery percentage, charging status, CPU usage, RAM usage, and running processes. It analyzes high-resource applications and gives smart recommendations to reduce power usage and extend laptop battery life.
+
+Main features:
+- Battery monitoring
+- CPU and RAM usage checking
+- Running process analysis
+- Rule-based decision engine
+- Battery-saving recommendations
+- Simple Tkinter dashboard
+
+Technologies used:
+Python, psutil, Tkinter, OS/time modules.
+
+GitHub link: [Paste your public GitHub link here]
+
+#Python #OperatingSystems #AgenticAI #BatteryOptimization #StudentProject

@@ -1,0 +1,17 @@
+Demo Video Script
+
+Hello everyone. My project is called Intelligent Battery Optimization Agent Using Python.
+
+This project solves a real-world problem of laptop battery drain. Many laptop users, especially students, use laptops for online classes, assignments, coding, and studying. However, they may not know which background applications are consuming high CPU, RAM, or battery power.
+
+My project monitors the laptop battery percentage, charging status, CPU usage, RAM usage, and running processes. Then it analyzes the system condition and gives smart recommendations to reduce power usage.
+
+This is the system diagram. The input sources include battery status, CPU usage, RAM usage, and running processes. The system monitor collects this information using Python psutil. Then the data collector sends the data to the analyzer. The analyzer finds high CPU apps, high RAM apps, and battery drain risks. After that, the decision engine checks rules such as battery below 30 percent, CPU above 60 percent, or high application usage. Finally, the system shows recommendations and safe actions to the user through the Tkinter dashboard.
+
+Now I will run the project. I open the terminal and type python main.py. The dashboard opens and shows battery level, charging status, CPU usage, RAM usage, top running processes, and agent recommendations.
+
+The agentic AI behavior of this project is Observe, Analyze, Decide, and Recommend. It observes laptop status, analyzes battery and process data, decides whether the system is normal, warning, or critical, and recommends actions such as closing high-usage apps, reducing workload, or enabling battery saver mode.
+
+The project uses Python, psutil, Tkinter, and OS/time modules. I also uploaded the full project to GitHub as a public repository.
+
+In conclusion, this project helps laptop users extend battery life by understanding which applications and system conditions are causing high power usage. Thank you.
